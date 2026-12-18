@@ -8,7 +8,6 @@ const IMAGES = [
   '/projects/music-playlists.webp',
   '/projects/hotel-rooms.webp',
   '/projects/restaurant-menu.webp',
-  '/projects/hotel-dining.webp',
 ];
 
 const ROW_ONE = IMAGES;

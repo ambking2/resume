@@ -32,7 +32,8 @@ const PROJECTS: Project[] = [
     href: 'https://spinas.ambking.workers.dev/',
     col1Image1: '/projects/hotel-main.webp',
     col1Image2: '/projects/hotel-rooms.webp',
-    col2Image: '/projects/hotel-dining.webp',
+    col2Image: '/projects/hotel-main.webp',
+    col2Position: '70% center',
   },
   {
     number: '03',
