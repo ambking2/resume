@@ -3,33 +3,33 @@ import FadeIn from '../components/FadeIn';
 const SERVICES = [
   {
     number: '01',
-    name: '3D Modeling',
+    name: 'Web Design & Development',
     description:
-      'Creation of detailed objects, characters, or environments tailored to specific client needs, ideal for games, products, and visualizations.',
+      'Designing and building modern, responsive websites with HTML, CSS, JavaScript, React, WordPress, and Elementor, with a focus on clean layout and user experience.',
   },
   {
     number: '02',
-    name: 'Rendering',
+    name: 'Front-End Development',
     description:
-      'High-quality, photorealistic renders that showcase designs with custom lighting, textures, and materials to bring concepts to life.',
+      'Turning designs into fast, responsive interfaces with React and modern JavaScript, with attention to detail and clean code.',
   },
   {
     number: '03',
-    name: 'Motion Design',
+    name: 'Graphic Design',
     description:
-      'Dynamic animations and motion graphics that add energy and storytelling to brands, products, and digital experiences.',
+      'Creating visual content and brand elements with Adobe Photoshop, Adobe Illustrator, and Figma for web and digital projects.',
   },
   {
     number: '04',
-    name: 'Branding',
+    name: 'SEO & Digital Marketing',
     description:
-      'Crafting cohesive visual identities -- from logos to full brand systems -- that communicate a clear and memorable presence.',
+      'Improving website visibility with search engine optimization and supporting digital marketing projects with content and visual assets.',
   },
   {
     number: '05',
-    name: 'Web Design',
+    name: 'Video Editing',
     description:
-      'Designing clean, modern, and conversion-focused websites with attention to layout, typography, and user experience.',
+      'Editing and preparing video content with Adobe Premiere Pro for social media and digital campaigns.',
   },
 ];
 

@@ -1,40 +1,25 @@
 import { useEffect, useRef } from 'react';
 
-const CDN = 'https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P';
-
+// Screenshots of Amirhossein's live projects.
 const IMAGES = [
-  `${CDN}/248bfc5d-56db-4239-9b8b-55d078c89c70.webp`,
-  `${CDN}/42da50f7-535b-49bc-a72a-0138b2f15755.webp`,
-  `${CDN}/7ada20e6-bbc6-453e-b6a4-680482f45f83.webp`,
-  `${CDN}/3bf83841-dc08-4ce8-8854-b34e6bbe7dd9.webp`,
-  `${CDN}/f5d2e3bf-2320-43f8-94ec-8b451f0537d8.webp`,
-  `${CDN}/2a92fa81-1507-4698-b82e-641a8e1ebd54.webp`,
-  `${CDN}/12228a3b-6b4d-4054-87b2-0b7b2e21a464.webp`,
-  `${CDN}/55e16004-e636-4340-8194-9719ea9f0033.webp`,
-  `${CDN}/1185e3d2-9101-42b5-bee0-54c53c1e2c66.webp`,
-  `${CDN}/7e8cae29-2041-43ae-ae70-4aa1ca292eba.webp`,
-  `${CDN}/18674b94-060b-4a3b-9fd4-5d25a0951ace.webp`,
-  `${CDN}/ef3346bf-f2a4-4657-8941-0b7dbf781c0e.webp`,
-  `${CDN}/f43de64a-7d88-4b0b-b9cb-d93ae4378f7d.webp`,
-  `${CDN}/02e9b7cc-3194-4206-b4d5-6280cce7170f.webp`,
-  `${CDN}/8dd2ab4a-166c-4c64-a6c4-57ef2c9618e3.webp`,
-  `${CDN}/0fcce704-0219-4d80-876f-fe1effbef7b5.webp`,
-  `${CDN}/78f09194-6f98-4b51-8bf2-555b3d613e5a.webp`,
-  `${CDN}/ec416072-5508-4057-81b3-db72b42c510c.webp`,
-  `${CDN}/c95010ee-ded7-45ac-82ca-b76f4e742dd7.webp`,
-  `${CDN}/c77626df-fc94-46d4-a032-069923d39ef0.webp`,
-  `${CDN}/5f31a038-b188-4d05-81e9-1427fc36609b.webp`,
+  '/projects/music-main.webp',
+  '/projects/hotel-main.webp',
+  '/projects/restaurant-main.webp',
+  '/projects/music-playlists.webp',
+  '/projects/hotel-rooms.webp',
+  '/projects/restaurant-menu.webp',
+  '/projects/hotel-dining.webp',
 ];
 
-const ROW_ONE = IMAGES.slice(0, 11);
-const ROW_TWO = IMAGES.slice(11);
+const ROW_ONE = IMAGES;
+const ROW_TWO = [...IMAGES].reverse();
 
 function Tile({ src, index }: { src: string; index: number }) {
   return (
     <div className="h-[270px] w-[420px] shrink-0 overflow-hidden rounded-2xl">
       <img
         src={src}
-        alt={`3D work ${index + 1}`}
+        alt={`Web design work ${index + 1}`}
         loading="lazy"
         draggable={false}
         className="h-full w-full rounded-2xl object-cover"
@@ -108,7 +93,7 @@ export default function MarqueeSection() {
           >
             {[0, 1, 2].map((copy) =>
               ROW_TWO.map((src, i) => (
-                <Tile key={`r2-${copy}-${i}`} src={src} index={ROW_ONE.length + i} />
+                <Tile key={`r2-${copy}-${i}`} src={src} index={i} />
               ))
             )}
           </div>
