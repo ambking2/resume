@@ -6,7 +6,12 @@ const DECOR_BASE =
   'https://shrug-person-78902957.figma.site/_components/v2/ebb2b8f25d8e24d5f0a5ca8af4c950de81aa2fd7';
 
 const ABOUT_TEXT =
-  "With more than five years of experience in design, i focus on branding, web design, and user experience, i truly enjoy working with businesses that aim to stand out and present their best image. Let's build something incredible together!";
+  "I am a web designer and developer with more than five years of experience in web design, digital marketing, and computer services. I build modern websites with React, WordPress, and Elementor, design visuals with Photoshop, Illustrator, and Figma, and truly enjoy working with businesses that want to stand out. Let's build something incredible together!";
+
+const CONTACTS = [
+  { label: 'ambking188@gmail.com', href: 'mailto:ambking188@gmail.com' },
+  { label: '0904 559 0254', href: 'tel:+989045590254' },
+];
 
 export default function AboutSection() {
   return (
@@ -97,9 +102,28 @@ export default function AboutSection() {
           />
         </div>
 
-        <FadeIn id="contact" delay={0.1} y={20}>
-          <ContactButton />
-        </FadeIn>
+        <div id="contact" className="flex flex-col items-center gap-6 sm:gap-8">
+          <FadeIn delay={0.1} y={20}>
+            <ContactButton />
+          </FadeIn>
+
+          <FadeIn
+            delay={0.2}
+            y={20}
+            className="flex flex-col items-center gap-2 text-[11px] font-medium uppercase tracking-[0.2em] text-[#D7E2EA]/60 sm:flex-row sm:gap-6 sm:text-xs"
+          >
+            {CONTACTS.map((contact) => (
+              <a
+                key={contact.label}
+                href={contact.href}
+                className="transition-colors duration-200 hover:text-[#D7E2EA]"
+              >
+                {contact.label}
+              </a>
+            ))}
+            <span>Tehran &amp; Karaj</span>
+          </FadeIn>
+        </div>
       </div>
     </section>
   );

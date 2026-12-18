@@ -4,12 +4,14 @@ import ContactButton from '../components/ContactButton';
 
 const NAV_LINKS = [
   { label: 'About', href: '#about' },
-  { label: 'Price', href: '#services' },
+  { label: 'Services', href: '#services' },
   { label: 'Projects', href: '#projects' },
   { label: 'Contact', href: '#contact' },
 ];
 
-const PORTRAIT_URL =
+// Drop your photo at public/portrait.png to replace the placeholder.
+const PORTRAIT_URL = '/portrait.png';
+const PORTRAIT_FALLBACK =
   'https://shrug-person-78902957.figma.site/_components/v2/d24c01ad3a56fc65e942a1f501eb73db42d7cf9a/Rectangle_40443.81459862.png';
 
 export default function HeroSection() {
@@ -42,9 +44,9 @@ export default function HeroSection() {
           as="h1"
           delay={0.15}
           y={40}
-          className="hero-heading mt-6 w-full whitespace-nowrap text-center text-[14vw] font-black uppercase leading-none tracking-tight sm:mt-4 sm:text-[15vw] md:-mt-5 md:text-[16vw] lg:text-[17.5vw]"
+          className="hero-heading mt-6 w-full whitespace-nowrap text-center text-[8.6vw] font-black uppercase leading-none tracking-tight sm:mt-4 sm:text-[8.9vw] md:-mt-5 md:text-[9.2vw] lg:text-[9.5vw]"
         >
-          Hi, i&apos;m jack
+          Hi, i&apos;m amirhossein
         </FadeIn>
       </div>
 
@@ -59,9 +61,15 @@ export default function HeroSection() {
           >
             <img
               src={PORTRAIT_URL}
-              alt="Jack, 3D creator"
+              alt="Amirhossein Bagheri, web designer and developer"
               draggable={false}
               className="w-full select-none object-contain"
+              onError={(e) => {
+                const img = e.currentTarget;
+                if (img.src.indexOf('portrait.png') !== -1) {
+                  img.src = PORTRAIT_FALLBACK;
+                }
+              }}
             />
           </Magnet>
         </FadeIn>
@@ -76,7 +84,8 @@ export default function HeroSection() {
           className="max-w-[160px] font-light uppercase leading-snug tracking-wide text-[#D7E2EA] sm:max-w-[220px] md:max-w-[260px]"
           style={{ fontSize: 'clamp(0.75rem, 1.4vw, 1.5rem)' }}
         >
-          a 3d creator driven by crafting striking and unforgettable projects
+          a web designer &amp; developer driven by crafting striking and unforgettable digital
+          projects
         </FadeIn>
 
         <FadeIn delay={0.5} y={20}>
