@@ -7,6 +7,8 @@ export default function LiveProjectButton({ className = '', href = '#' }: LivePr
   return (
     <a
       href={href}
+      target={href === '#' ? undefined : '_blank'}
+      rel={href === '#' ? undefined : 'noopener noreferrer'}
       onClick={(e) => {
         if (href === '#') e.preventDefault();
       }}
